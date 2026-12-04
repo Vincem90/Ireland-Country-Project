@@ -10,7 +10,7 @@ nav{
     gap:20px;
 }
 .left{
-    flex:1;
+    flex:0.5;
 }
 .right{
     flex:1;
@@ -29,4 +29,26 @@ nav{
 }
 .right{
     font-size:30px;
+}
+.links{
+    border-radius: 6px;
+    border: 3px solid orange;
+    text-decoration: none;
+    padding: 20px;
+}
+h2{
+    text-decoration: underline;
+}
+.bot p{
+    size: 1%;
+    border: 3px solid green;
+    font-size:large;
+}
+.bot1 img{
+    width:500px;
+    height:400px;
+    justify-content: center;
+}
+.bot1 p{
+    font-size:x-large
 }
